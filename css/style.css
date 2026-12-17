@@ -1,0 +1,72 @@
+body {
+  font-family: "Montserrat","Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif;
+  font-size: 15px;
+  letter-spacing: .05em;
+  color: #333;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: bottom;
+  border-style: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+p{
+    font-weight:  20px;
+}
+div{
+    text-align: left;
+    font-size: xx-large;
+}
+.koumoku{
+    font-size:x-large;
+}
+.name{
+   font-size: large;
+}
+.circle-img {
+  width: 150px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#loading-left,
+#loading-right{
+  background: #333;
+  position: fixed;
+  width: 50vw;
+  height: 100vh;
+}
+#loading-left{
+  left: 0;
+  transform-origin: left top;
+}
+#loading-right{
+  right: 0;
+  transform-origin: right top;
+}
+#loading{
+  background: #333;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+}
+#loading-screen{
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  translate: 0 100vh;
+}
+#loading p{
+  font-size: 2rem;
+  font-family: 'Courier New', Courier, monospace;
+  color:white;
+}
